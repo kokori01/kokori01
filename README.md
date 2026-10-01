@@ -3,7 +3,7 @@
 **Data Science · Machine Learning · Analytics Engineering**  
 London, UK · Open to UK data roles
 
-[LinkedIn](https://www.linkedin.com/in/koray-tumay/) · [Email](mailto:koray.tumay@ozu.edu.tr)
+[LinkedIn](https://www.linkedin.com/in/koray-tumay/) · [Email](mailto:koraytumay2026@gmail.com)
 
 I build evidence-led data products: reproducible pipelines, leakage-safe evaluation, explainable models and decision systems whose claims can be traced back to tests and data.
 
