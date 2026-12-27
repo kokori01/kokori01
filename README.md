@@ -9,6 +9,14 @@ I build evidence-led data products: reproducible pipelines, leakage-safe evaluat
 
 ## Selected projects
 
+### [Credit card default prediction in MATLAB](https://github.com/kokori01/credit-default-matlab)
+
+I compared logistic regression and random forest on 30,000 credit card records. My forest was 81.97% accurate on the test set, yet it missed 868 of 1,328 defaults. Changing the threshold made a bigger difference than switching models.
+
+- Lowering the threshold caught 394 more defaults and raised 788 more false alarms
+- Five-fold validation, permutation importance and a separate test set of 6,000 customers
+- [Research poster](https://github.com/kokori01/credit-default-matlab/blob/main/docs/poster.pdf) · [Video walkthrough](https://github.com/kokori01/credit-default-matlab/releases/tag/v1.0.0)
+
 ### [PlacementLens UK](https://github.com/kokori01/placement-lens-uk)
 
 An explainable career-intelligence platform for UK data roles. It combines permitted job APIs, provenance-aware ingestion, a hybrid TF-IDF and skills ranker, normalized SQLite analytics, FastAPI and a responsive dashboard.
