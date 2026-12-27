@@ -15,7 +15,7 @@ I compared logistic regression and random forest on 30,000 credit card records. 
 
 - Lowering the threshold caught 394 more defaults and raised 788 more false alarms
 - Five-fold validation, permutation importance and a separate test set of 6,000 customers
-- [Research poster](https://github.com/kokori01/credit-default-matlab/blob/main/docs/poster.pdf) · [Video walkthrough](https://github.com/kokori01/credit-default-matlab/releases/tag/v1.0.0)
+- [Research poster](https://github.com/kokori01/credit-default-matlab/blob/main/docs/poster.pdf)
 
 ### [PlacementLens UK](https://github.com/kokori01/placement-lens-uk)
 
